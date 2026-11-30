@@ -1,53 +1,98 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="bn">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#6d35df"><title>EarnNova — Task Earning</title>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAMIR INKAM BD</title>
 <style>
-:root{--ink:#21163d;--muted:#776d91;--purple:#713ce7;--pink:#ed4f9b;--green:#18ad78}
-*{box-sizing:border-box}body{margin:0;background:linear-gradient(135deg,#f7f2ff,#eefaff);font-family:system-ui,"Noto Sans Bengali",sans-serif;color:var(--ink)}button,input{font:inherit}button{cursor:pointer;border:0}
-#loader{position:fixed;inset:0;z-index:10;background:linear-gradient(135deg,#6737dc,#ec4b9d);display:grid;place-items:center;color:white;transition:.45s}.loader{text-align:center}.logo{width:76px;height:76px;border-radius:24px;background:#ffffff25;display:grid;place-items:center;font-size:38px;margin:auto auto 14px}.spin{width:28px;height:28px;border:3px solid #ffffff55;border-top-color:white;border-radius:50%;animation:s .8s linear infinite;margin:18px auto}@keyframes s{to{transform:rotate(360deg)}}
-.app{max-width:1100px;margin:auto;padding:17px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:17px}.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px}.mark{background:linear-gradient(135deg,var(--purple),var(--pink));color:white;border-radius:14px;width:42px;height:42px;display:grid;place-items:center}.user{background:white;padding:10px 13px;border-radius:14px;font-size:13px}
-.hero{background:linear-gradient(115deg,#6938dd,#a342d6 55%,#ed529a);color:white;border-radius:26px;padding:24px;box-shadow:0 16px 40px #8a48d83b}.hero small{opacity:.85}.balance{font-size:38px;font-weight:900;margin:5px 0}.hero button{background:#ffffff24;border:1px solid #ffffff55;color:white;padding:10px 14px;border-radius:12px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.stat,.panel,.tile{background:white;border:1px solid #eee9fb;border-radius:19px;padding:16px;box-shadow:0 7px 22px #4930780b}.stat strong{display:block;font-size:21px;margin-top:5px}.stat span{font-size:12px;color:var(--muted)}
-nav{display:flex;gap:8px;overflow:auto;margin:16px 0}nav button{white-space:nowrap;padding:10px 14px;border-radius:12px;background:white;color:#65577f;font-weight:700}nav button.active{background:#26184b;color:white}
-.page{display:none}.page.active{display:block}.heading{display:flex;justify-content:space-between;align-items:center;margin:22px 2px 12px}.heading h2{font-size:18px;margin:0}.heading small{color:var(--muted)}
-.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.tile{min-height:160px}.tile .emoji{font-size:30px}.tile h3{margin:8px 0 5px;font-size:16px}.tile p,.muted{color:var(--muted);font-size:12px;line-height:1.6}.tile button,.primary{background:linear-gradient(100deg,var(--purple),var(--pink));color:white;padding:10px 14px;border-radius:12px;font-weight:750;margin-top:10px}.tile button:disabled{opacity:.5}.optional{border:1px dashed #b9a7e9;background:#ffffff9c}
-.notice{background:#fff8e8;color:#77541a;border:1px solid #f7e5b6;padding:12px 14px;border-radius:14px;font-size:12px;line-height:1.6;margin-top:15px}.task,.rank{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #f0edf7}.task:last-child,.rank:last-child{border:0}.task small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.reward{color:var(--green);font-weight:850;white-space:nowrap}.medal{width:34px;height:34px;border-radius:11px;background:#f2edff;display:grid;place-items:center}.rank .name{flex:1;font-size:13px}
-.modal{display:none;position:fixed;inset:0;background:#160c2b88;z-index:20;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modalbox{background:white;border-radius:21px;padding:22px;width:min(420px,100%)}.modalbox input{width:100%;padding:12px;border:1px solid #e5def4;border-radius:11px;margin:7px 0 12px}.close{float:right;background:#f2eff8;border-radius:9px;padding:5px 10px}.footer{text-align:center;color:#9188a5;font-size:11px;padding:25px 5px}
-@media(max-width:700px){.app{padding:13px}.tiles{grid-template-columns:1fr 1fr}.stat{padding:12px}.stat strong{font-size:17px}.balance{font-size:32px}}@media(max-width:390px){.tiles{grid-template-columns:1fr}}
-</style></head>
+:root{--navy:#142b50;--blue:#2563eb;--bg:#f3f6fc;--ink:#17233b;--muted:#68758c;--green:#0d9b68}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:var(--ink)}
+header{background:linear-gradient(120deg,#10264a,#2456a5);color:white;padding:18px 16px 22px;box-shadow:0 4px 16px #10264a25}
+.brand{font-size:23px;font-weight:900;letter-spacing:.5px;text-align:center}.tag{text-align:center;color:#dce8ff;font-size:11px;letter-spacing:2px;margin-top:3px}
+.wrap{max-width:720px;margin:auto;padding:16px}.card{background:white;border-radius:18px;padding:18px;margin:13px 0;box-shadow:0 5px 22px #1c37600c}
+h2,h3{margin:0 0 12px}h2{font-size:20px}h3{font-size:16px}
+input,button,select{font:inherit}input{width:100%;padding:13px;border:1px solid #dbe2ee;border-radius:11px;margin:6px 0 12px;background:#fbfcff}
+button{border:0;border-radius:11px;padding:12px 15px;background:var(--blue);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#eaf0ff;color:#244c9b}button.danger{background:#b42335}button:disabled{opacity:.55}
+.row{display:flex;gap:9px;flex-wrap:wrap}.row>*{flex:1}.muted{color:var(--muted);font-size:13px}.hidden{display:none!important}
+.stat{background:#edf4ff;border-radius:13px;padding:14px;flex:1;min-width:120px}.stat b{display:block;font-size:23px;color:#174a9c}
+nav{display:flex;gap:8px;overflow:auto;padding:4px 0 10px}nav button{white-space:nowrap;padding:10px 13px}
+.item{border:1px solid #e7ebf3;border-radius:13px;padding:13px;margin:9px 0}.pill{display:inline-block;padding:4px 9px;background:#e8f8f1;color:#08784f;border-radius:99px;font-size:12px}
+.notice{padding:11px;border-radius:10px;background:#fff7df;color:#75520b;font-size:13px;margin:10px 0}
+a{color:#2456a5;word-break:break-all}
+label{font-size:13px;font-weight:650}
+</style>
+</head>
 <body>
-<div id="loader"><div class="loader"><div class="logo">🚀</div><h2 style="margin:0">EarnNova</h2><div>সহজ কাজ, স্মার্ট রিওয়ার্ড</div><div class="spin"></div><small>লোড হচ্ছে...</small></div></div>
-<main class="app">
-<header class="top"><div class="brand"><div class="mark">✦</div>EarnNova</div><div class="user">👤 <span id="username">নতুন সদস্য</span></div></header>
-<section class="hero"><small>আপনার মোট ব্যালেন্স</small><div class="balance">৳<span id="balance">30.00</span></div><span>🎁 স্বাগতম বোনাসসহ</span><button style="float:right" onclick="openWithdraw()">বিকাশে উত্তোলন ↗</button><div style="clear:both"></div></section>
-<div class="stats"><div class="stat">🎁<strong>৳৩০</strong><span>স্বাগতম বোনাস</span></div><div class="stat">🎯<strong id="done">০</strong><span>সম্পন্ন কাজ</span></div><div class="stat">🏆<strong>#১২</strong><span>র‍্যাঙ্ক (ডেমো)</span></div></div>
-<nav><button class="active" onclick="showPage('home',this)">🏠 হোম</button><button onclick="showPage('tasks',this)">💰 আয় করুন</button><button onclick="showPage('leader',this)">🏆 লিডারবোর্ড</button><button onclick="showPage('wallet',this)">👛 ওয়ালেট</button></nav>
-<section id="home" class="page active"><div class="heading"><h2>আপনার আয়ের জায়গা</h2><small>৩টি অপশন</small></div><div class="tiles">
-<div class="tile"><div class="emoji">📺</div><h3>এড দেখে ইনকাম</h3><p>অনুমোদিত বিজ্ঞাপন দেখে যোগ্য হলে রিওয়ার্ড পান।</p><button onclick="showPage('tasks',document.querySelectorAll('nav button')[1])">শুরু করুন</button></div>
-<div class="tile"><div class="emoji">🎮</div><h3>মিনি গেম</h3><p>ছোট গেম খেলুন, পয়েন্ট সংগ্রহ করুন।</p><button onclick="showPage('tasks',document.querySelectorAll('nav button')[1])">খেলুন</button></div>
-<div class="tile optional"><div class="emoji">✨</div><h3>শীঘ্রই আসছে</h3><p>এই অপশনটি পরে আপনার পছন্দমতো যোগ করা যাবে।</p><button disabled>পরে যোগ হবে</button></div></div>
-<div class="notice">ℹ️ এটি একটি ফ্রন্টএন্ড ডেমো। এখানে দেখানো টাকা নমুনা ব্যালেন্স; আসল বিজ্ঞাপন আয় বা বিকাশ পেমেন্ট নয়।</div></section>
-<section id="tasks" class="page"><div class="heading"><h2>কাজ করে রিওয়ার্ড নিন</h2><small>ডেমো মোড</small></div><div class="panel">
-<div class="task"><div>📺 <b>বিজ্ঞাপন দেখার সুবিধা</b><small>এখনো কোনো বিজ্ঞাপন নেটওয়ার্ক যুক্ত নেই</small></div><span class="reward">—</span></div>
-<div class="notice" style="margin:8px 0">প্রকৃত বিজ্ঞাপন আয়ের জন্য অনুমোদিত বিজ্ঞাপন নেটওয়ার্ক যুক্ত করতে হবে। নিজের বিজ্ঞাপনে কৃত্রিম ভিউ বা ক্লিক তৈরি করা যাবে না।</div>
-<div class="task"><div>🧠 <b>দ্রুত কুইজ</b><small>৩টি প্রশ্নের উত্তর দিন · নমুনা রিওয়ার্ড</small></div><button class="primary" onclick="playQuiz()">খেলুন · ৳২</button></div>
-<div class="task"><div>🎯 <b>নাম্বার অনুমান</b><small>১–৫ এর মধ্যে সঠিক সংখ্যা অনুমান করুন</small></div><button class="primary" onclick="playGuess()">খেলুন · ৳১</button></div></div></section>
-<section id="leader" class="page"><div class="heading"><h2>🏆 সাপ্তাহিক লিডারবোর্ড</h2><small>নমুনা তালিকা</small></div><div class="panel" id="leaderlist"></div><p class="muted">বাস্তব ইউজারের র‍্যাঙ্কিং দেখাতে সার্ভার ও ডেটাবেস দরকার।</p></section>
-<section id="wallet" class="page"><div class="heading"><h2>👛 আমার ওয়ালেট</h2><small>লেনদেন</small></div><div class="panel"><div class="muted">বর্তমান ডেমো ব্যালেন্স</div><div style="font-size:32px;font-weight:900;margin:5px 0 15px">৳<span id="walletbalance">30.00</span></div><button class="primary" onclick="openWithdraw()">বিকাশে উত্তোলনের অনুরোধ</button><h3 style="font-size:15px;margin:22px 0 5px">সাম্প্রতিক কার্যক্রম</h3><div id="history" class="muted">এখনো কোনো কার্যক্রম নেই।</div></div><div class="notice">উত্তোলন ফর্মটি ডেমো। প্রকৃত বিকাশ পেমেন্টের জন্য অনুমোদিত পেমেন্ট ইন্টিগ্রেশন ও নিরাপদ ব্যাকএন্ড লাগবে।</div></section>
-<div class="footer">EarnNova © 2026 · Demo interface</div></main>
-<div class="modal" id="withdrawModal"><div class="modalbox"><button class="close" onclick="closeWithdraw()">✕</button><h3>বিকাশে উত্তোলন</h3><p class="muted">এটি ডেমো অনুরোধ; টাকা পাঠানো হবে না।</p><label class="muted">বিকাশ নম্বর</label><input id="bkash" placeholder="01XXXXXXXXX" maxlength="11"><label class="muted">টাকার পরিমাণ</label><input id="amount" type="number" min="50" placeholder="সর্বনিম্ন ৫০ টাকা"><button class="primary" style="width:100%" onclick="requestWithdraw()">ডেমো অনুরোধ জমা দিন</button><p id="withdrawMsg" class="muted"></p></div></div>
+<header><div class="brand">SAMIR INKAM BD</div><div class="tag">EARN • PLAY • REWARD</div></header>
+<div class="wrap">
+<section id="authView">
+ <div class="card">
+  <h2 id="authTitle">লগইন করুন</h2>
+  <div id="registerFields" class="hidden">
+   <label>আপনার নাম</label><input id="regName" placeholder="নাম লিখুন">
+  </div>
+  <label>ইমেইল</label><input id="email" type="email" autocomplete="email" placeholder="name@example.com">
+  <label>পাসওয়ার্ড</label><input id="password" type="password" autocomplete="current-password" placeholder="কমপক্ষে ৬ অক্ষর">
+  <div id="confirmWrap" class="hidden"><label>পাসওয়ার্ড নিশ্চিত করুন</label><input id="confirmPassword" type="password" placeholder="আবার পাসওয়ার্ড লিখুন"></div>
+  <button id="authButton" style="width:100%">লগইন</button>
+  <p class="muted" id="toggleText">নতুন অ্যাকাউন্ট? <a href="#" id="toggleAuth">রেজিস্ট্রেশন করুন</a></p>
+  <p class="muted"><a href="#" id="forgot">পাসওয়ার্ড ভুলে গেছেন?</a></p>
+ </div>
+ <div class="notice">নতুন অ্যাকাউন্ট খুলতে Firebase Authentication-এ Email/Password চালু থাকতে হবে।</div>
+</section>
+
+<section id="appView" class="hidden">
+ <div class="card">
+  <div class="row" style="align-items:center"><div><div class="muted">স্বাগতম</div><h2 id="welcomeName">ইউজার</h2></div><button class="secondary" id="logoutBtn">লগআউট</button></div>
+  <div class="row">
+   <div class="stat"><span class="muted">আপনার ব্যালেন্স</span><b id="balance">৳0.00</b></div>
+   <div class="stat"><span class="muted">আজকের বিজ্ঞাপন ক্লিক</span><b id="adCount">0</b></div>
+  </div>
+ </div>
+ <nav>
+  <button data-tab="home">হোম</button><button data-tab="ads">বিজ্ঞাপন</button><button data-tab="quiz">কুইজ</button><button data-tab="withdraw">উত্তোলন</button><button data-tab="history">হিসাব</button>
+ </nav>
+ <div id="tab-home" class="tab card"><h2>ড্যাশবোর্ড</h2><p class="muted">বিজ্ঞাপন, কুইজ ও আপনার অ্যাকাউন্টের তথ্য এখানে দেখুন।</p><div id="announcement"></div></div>
+ <div id="tab-ads" class="tab card hidden"><h2>বিজ্ঞাপন দেখে ইনকাম</h2><p class="muted">বিজ্ঞাপন খুললে শুধু ক্লিক রেকর্ড হবে। সাধারণ লিংক থেকে বিজ্ঞাপন সত্যি দেখা হয়েছে যাচাই করা যায় না।</p><div id="adsList">লোড হচ্ছে...</div></div>
+ <div id="tab-quiz" class="tab card hidden"><h2>কুইজ গেম</h2><div id="quizList">লোড হচ্ছে...</div><div id="quizPlay" class="hidden"></div></div>
+ <div id="tab-withdraw" class="tab card hidden"><h2>টাকা উত্তোলনের আবেদন</h2><label>বিকাশ নম্বর</label><input id="bkash" placeholder="01XXXXXXXXX"><label>টাকার পরিমাণ</label><input id="withdrawAmount" type="number" min="1" placeholder="যেমন ১০০"><button id="withdrawBtn">আবেদন জমা দিন</button><p class="muted">আবেদন অ্যাডমিনের অনুমোদনের অপেক্ষায় থাকবে।</p></div>
+ <div id="tab-history" class="tab card hidden"><h2>লেনদেনের হিসাব</h2><div id="historyList">লোড হচ্ছে...</div></div>
+</section>
+<div class="muted" style="text-align:center;padding:18px">© SAMIR INKAM BD</div>
+</div>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
 <script>
-const KEY='earnnova_demo_v1';let data={balance:30,done:0,history:[]};
-try{let old=JSON.parse(localStorage.getItem(KEY));if(old&&typeof old.balance==='number')data=old}catch(e){}
-function render(){balance.textContent=data.balance.toFixed(2);walletbalance.textContent=data.balance.toFixed(2);done.textContent=data.done.toLocaleString('bn-BD');history.innerHTML=data.history.length?data.history.slice().reverse().map(x=>`<div class="task"><span>${x.label}<small>${x.date}</small></span><b class="reward">${x.amount}</b></div>`).join(''):'এখনো কোনো কার্যক্রম নেই।';}
-function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
-function addReward(n,label){data.balance+=n;data.done++;data.history.push({label,amount:'+৳'+n,date:new Date().toLocaleString('bn-BD')});save();alert('ডেমো রিওয়ার্ড ৳'+n+' যোগ হয়েছে!')}
-function showPage(id,btn){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active')}
-function playQuiz(){let qs=[['বাংলাদেশের রাজধানী কোনটি?',['ঢাকা','খুলনা','রাজশাহী'],0],['২ + ৩ কত?',['৪','৫','৬'],1],['সপ্তাহে কয় দিন?',['৫','৬','৭'],2]],score=0;for(let q of qs){let a=prompt(q[0]+'\n1. '+q[1][0]+'\n2. '+q[1][1]+'\n3. '+q[1][2]+'\nউত্তর ১, ২ অথবা ৩ লিখুন');if(a===String(q[2]+1))score++}if(score===3)addReward(2,'কুইজ সম্পন্ন');else alert('আপনি '+score+'/৩ সঠিক করেছেন। আবার চেষ্টা করুন!')}
-function playGuess(){let n=Math.floor(Math.random()*5)+1,a=prompt('১ থেকে ৫ এর মধ্যে একটি সংখ্যা লিখুন');if(Number(a)===n)addReward(1,'নাম্বার গেম জিতেছেন');else alert('সঠিক সংখ্যা ছিল '+n+'। আবার চেষ্টা করুন!')}
-function openWithdraw(){withdrawModal.classList.add('show')}function closeWithdraw(){withdrawModal.classList.remove('show')}
-function requestWithdraw(){let p=bkash.value.trim(),a=Number(amount.value);if(!/^01\d{9}$/.test(p)){withdrawMsg.textContent='সঠিক ১১ সংখ্যার বিকাশ নম্বর দিন।';return}if(!Number.isFinite(a)||a<50){withdrawMsg.textContent='সর্বনিম্ন উত্তোলন ৫০ টাকা।';return}if(a>data.balance){withdrawMsg.textContent='আপনার ব্যালেন্স পর্যাপ্ত নয়।';return}withdrawMsg.textContent='ডেমো অনুরোধ গ্রহণ করা হয়েছে। কোনো টাকা পাঠানো হয়নি।'}
-const names=['রাফি','নুসরাত','সাকিব','মিম','তানভীর'];leaderlist.innerHTML=names.map((n,i)=>`<div class="rank"><div class="medal">${['🥇','🥈','🥉','🏅','🏅'][i]}</div><div class="name">${n}</div><strong>৳${[1250,980,760,540,420][i]}</strong></div>`).join('');
-render();setTimeout(()=>{loader.style.opacity='0';setTimeout(()=>loader.remove(),500)},1200);
-</script></body></html>
+const firebaseConfig = {
+  apiKey: "AIzaSyC_EqLsDjLuXu_KZskzqfOnF95G_J0L350",
+  authDomain: "samir-360fd.firebaseapp.com",
+  databaseURL: "https://samir-360fd-default-rtdb.firebaseio.com",
+  projectId: "samir-360fd",
+  storageBucket: "samir-360fd.firebasestorage.app",
+  messagingSenderId: "724960870105",
+  appId: "1:724960870105:web:254ce90d3c85141fd1c8c8"
+};
+firebase.initializeApp(firebaseConfig);
+const auth=firebase.auth(), db=firebase.firestore();
+const $=id=>document.getElementById(id);
+let isRegister=false, currentUser=null, profile=null, adsCache=[], quizzesCache=[];
+function money(n){return "৳"+Number(n||0).toFixed(2)}
+function msg(e){alert(e?.message||String(e))}
+function setMode(reg){isRegister=reg;$("authTitle").textContent=reg?"নতুন অ্যাকাউন্ট তৈরি করুন":"লগইন করুন";$("authButton").textContent=reg?"রেজিস্ট্রেশন":"লগইন";$("registerFields").classList.toggle("hidden",!reg);$("confirmWrap").classList.toggle("hidden",!reg);$("toggleText").innerHTML=reg?'আগে অ্যাকাউন্ট আছে? <a href="#" id="toggleAuth">লগইন করুন</a>':'নতুন অ্যাকাউন্ট? <a href="#" id="toggleAuth">রেজিস্ট্রেশন করুন</a>';document.querySelector("#toggleAuth").onclick=e=>{e.preventDefault();setMode(!isRegister)}}
+$("toggleAuth").onclick=e=>{e.preventDefault();setMode(true)};
+$("authButton").onclick=async()=>{let email=$("email").value.trim(),pass=$("password").value;try{if(isRegister){let name=$("regName").value.trim();if(!name)throw Error("আপনার নাম লিখুন");if(pass!==$("confirmPassword").value)throw Error("দুটি পাসওয়ার্ড মেলেনি");if(pass.length<6)throw Error("পাসওয়ার্ড কমপক্ষে ৬ অক্ষরের হতে হবে");let c=await auth.createUserWithEmailAndPassword(email,pass);await c.user.updateProfile({displayName:name});await db.collection("users").doc(c.user.uid).set({uid:c.user.uid,name,email,createdAt:firebase.firestore.FieldValue.serverTimestamp(),balance:30,bonusGranted:true},{merge:true});alert("অ্যাকাউন্ট তৈরি হয়েছে। ৩০ টাকা স্বাগতম বোনাস প্রোফাইলে দেখানো হবে।");}else await auth.signInWithEmailAndPassword(email,pass)}catch(e){msg(e)}};
+$("forgot").onclick=async e=>{e.preventDefault();let email=$("email").value.trim();if(!email)return alert("আগে ইমেইল লিখুন");try{await auth.sendPasswordResetEmail(email);alert("পাসওয়ার্ড রিসেট ইমেইল পাঠানো হয়েছে")}catch(e){msg(e)}};
+$("logoutBtn").onclick=()=>auth.signOut();
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.add("hidden"));$("tab-"+b.dataset.tab).classList.remove("hidden");if(b.dataset.tab==="ads")loadAds();if(b.dataset.tab==="quiz")loadQuizzes();if(b.dataset.tab==="history")loadHistory()});
+auth.onAuthStateChanged(async u=>{currentUser=u;$("authView").classList.toggle("hidden",!!u);$("appView").classList.toggle("hidden",!u);if(u){await loadProfile();loadAnnouncement()}});
+async function loadProfile(){let s=await db.collection("users").doc(currentUser.uid).get();profile=s.data()||{};$("welcomeName").textContent=profile.name||currentUser.displayName||"ইউজার";$("balance").textContent=money(profile.balance||0);let day=new Date().toISOString().slice(0,10);let a=await db.collection("adClicks").where("uid","==",currentUser.uid).where("day","==",day).get();$("adCount").textContent=a.size}
+async function loadAnnouncement(){let s=await db.collection("settings").doc("main").get();$("announcement").textContent=s.exists?(s.data().announcement||""):""}
+async function loadAds(){let box=$("adsList");box.textContent="লোড হচ্ছে...";try{let s=await db.collection("ads").where("active","==",true).get();adsCache=s.docs.map(d=>({id:d.id,...d.data()}));box.innerHTML="";if(!adsCache.length){box.textContent="এখন কোনো বিজ্ঞাপন নেই";return}adsCache.forEach(ad=>{let el=document.createElement("div");el.className="item";let title=document.createElement("b");title.textContent=ad.title||"বিজ্ঞাপন";let p=document.createElement("p");p.className="muted";p.textContent="প্রতি ক্লিকে সম্ভাব্য পুরস্কার: "+money(ad.reward||0)+" | দৈনিক সীমা: "+(ad.dailyLimit||0);let btn=document.createElement("button");btn.textContent="বিজ্ঞাপন খুলুন";btn.onclick=()=>openAd(ad);el.append(title,p,btn);box.append(el)})}catch(e){box.textContent="বিজ্ঞাপন লোড হয়নি: "+e.message}}
+async function openAd(ad){try{if(!/^https?:\/\//i.test(ad.url||""))throw Error("বিজ্ঞাপনের লিংক সঠিক নয়");let day=new Date().toISOString().slice(0,10);let q=await db.collection("adClicks").where("uid","==",currentUser.uid).where("adId","==",ad.id).where("day","==",day).get();if(ad.dailyLimit&&q.size>=ad.dailyLimit)throw Error("আজকের সীমা শেষ");await db.collection("adClicks").add({uid:currentUser.uid,adId:ad.id,day,createdAt:firebase.firestore.FieldValue.serverTimestamp(),rewardClaimed:false});window.open(ad.url,"_blank","noopener");await loadProfile();alert("বিজ্ঞাপনের লিংক খোলা হয়েছে। ক্লিক রেকর্ড হয়েছে; এটি ভিউ যাচাই নয়।")}catch(e){msg(e)}}
+async function loadQuizzes(){let box=$("quizList");box.textContent="লোড হচ্ছে...";$("quizPlay").classList.add("hidden");try{let s=await db.collection("quizzes").where("active","==",true).get();quizzesCache=s.docs.map(d=>({id:d.id,...d.data()}));box.innerHTML="";if(!quizzesCache.length){box.textContent="এখন কোনো কুইজ নেই";return}quizzesCache.forEach(q=>{let el=document.createElement("div");el.className="item";let b=document.createElement("b");b.textContent=q.title||"কুইজ";let p=document.createElement("p");p.className="muted";p.textContent=(q.questions||[]).length+"টি প্রশ্ন";let btn=document.createElement("button");btn.textContent="খেলুন";btn.onclick=()=>startQuiz(q);el.append(b,p,btn);box.append(el)})}catch(e){box.textContent="কুইজ লোড হয়নি: "+e.message}}
+function startQuiz(q){let area=$("quizPlay");area.classList.remove("hidden");$("quizList").classList.add("hidden");let idx=0,score=0;function render(){area.innerHTML="";if(idx>=q.questions.length){let h=document.createElement("h3");h.textContent="কুইজ শেষ!";let p=document.createElement("p");p.textContent="আপনার সঠিক উত্তর: "+score+"/"+q.questions.length;area.append(h,p);let back=document.createElement("button");back.textContent="কুইজ তালিকায় ফিরুন";back.onclick=()=>{$("quizList").classList.remove("hidden");area.classList.add("hidden")};area.append(back);return}let item=q.questions[idx],h=document.createElement("h3");h.textContent=(idx+1)+". "+item.question;area.append(h);(item.options||[]).forEach((op,i)=>{let b=document.createElement("button");b.className="secondary";b.style.display="block";b.style.width="100%";b.style.margin="7px 0";b.textContent=op;b.onclick=()=>{if(i===Number(item.answer))score++;idx++;render()};area.append(b)})}render()}
+$("withdrawBtn").onclick=async()=>{try{let amount=Number($("withdrawAmount").value),phone=$("bkash").value.trim();if(!/^01[3-9]\d{8}$/.test(phone))throw Error("সঠিক বিকাশ নম্বর লিখুন");if(!Number.isFinite(amount)||amount<=0)throw Error("সঠিক টাকার পরিমাণ লিখুন");if(amount>Number(profile.balance||0))throw Error("পর্যাপ্ত ব্যালেন্স নেই");await db.collection("withdrawals").add({uid:currentUser.uid,email:currentUser.email,phone,amount,status:"pending",createdAt:firebase.firestore.FieldValue.serverTimestamp()});alert("উত্তোলনের আবেদন জমা হয়েছে। অনুমোদনের অপেক্ষায় আছে।")}catch(e){msg(e)}};
+async function loadHistory(){let box=$("historyList");box.textContent="লোড হচ্ছে...";try{let s=await db.collection("withdrawals").where("uid","==",currentUser.uid).get();box.innerHTML="";if(s.empty){box.textContent="এখনো কোনো আবেদন নেই";return}s.forEach(d=>{let x=d.data(),el=document.createElement("div");el.className="item";el.textContent=money(x.amount)+" — "+(x.status||"pending");box.append(el)})}catch(e){box.textContent=e.message}}
+</script>
+</body></html>
